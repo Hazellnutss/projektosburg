@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="../../css/vier.css">
+
+</head>
+<body>
+    
+<p>   Passwort Eingeben: <input id='password' type='text'  /></p>
+<a href="main.html" onclick="javascript:return validatePass()">Passwort Eingeben</a>
+<script>
+function validatePass(){
+    if(document.getElementById('password').value == 'markus'){
+        return true;
+        
+    }else{
+        alert('Verlassen sie diese Seite hier gibts nichts fuer Sie!!');
+        return false;
+    }
+}
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+/* Colour tokens — override to re-skin the effect:
+   --ink    main text colour (defaults to currentColor)
+   --ink-2  primary accent   --ink-3  secondary accent */
+:root { --ink: currentColor; --ink-2: #FF4FD8; --ink-3: #4FF8FF; }
+
+/* 02 Glitchcore — RGB channel-split glitch with sliced jumps */
+.fx-glitch {
+  position: relative;
+  font: 600 30px/1.1 "JetBrains Mono", monospace;
+  letter-spacing: .06em;
+  color: var(--ink);
+}
+.fx-glitch::before, .fx-glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+}
+.fx-glitch::before {
+  color: var(--ink-2);
+  clip-path: inset(0 0 55% 0);
+  animation: fx-glitch-a 2.6s steps(1) infinite;
+}
+.fx-glitch::after {
+  color: var(--ink-3);
+  clip-path: inset(45% 0 0 0);
+  animation: fx-glitch-b 2.6s steps(1) infinite;
+}
+@keyframes fx-glitch-a {
+  0%, 12%, 20%, 55%, 100% { transform: translate(0); opacity: 0; }
+  13% { transform: translate(-5px, -2px); opacity: .9; }
+  16% { transform: translate(4px, 1px);   opacity: .9; }
+  48% { transform: translate(-3px, 2px);  opacity: .9; }
+  51% { transform: translate(2px, -1px);  opacity: .9; }
+}
+@keyframes fx-glitch-b {
+  0%, 14%, 22%, 60%, 100% { transform: translate(0); opacity: 0; }
+  15% { transform: translate(5px, 2px);   opacity: .9; }
+  18% { transform: translate(-4px, -1px); opacity: .9; }
+  52% { transform: translate(3px, -2px);  opacity: .9; }
+  56% { transform: translate(-2px, 1px);  opacity: .9; }
+}
+
+/* NEXTLAB
+   Phase 1: einfache Grundgestaltung
+   Phase 2: Boxmodell gezielt einsetzen
+*/
+html{
+   background-color: aliceblue;
+}
+
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+     max-width:600px;                                                
+            margin: 40px auto;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0px 16px 38px rgba(0, 0, 0, 0.15);
+            background-color: #ffffff;
+}
+
+h1{
+   font-size: 65px;
+   color: navy;
+   text-align: top;
+
+}
+
+
+.img1{
+   width: 600px;
+   object-fit: cover;
+   border-radius: 5px;
+}
+
+.hypr{
+   background-color: aliceblue;
+   margin: 25px 0px 30px;
+   padding: 10px;
+   width: auto;
+   border-left: 5px solid navy;
+   border-radius: 10px 10px 10x;
+   font-weight: bold;
+   font-size: 18px;
+   text-decoration: none;
+
+}
+
+a{
+   text-decoration: none;
+   margin-right: 20px;
+}
+
+a:hover{
+   color: #ffa500;
+   text-decoration: solid underline;
+   
+}
+
+.unterbox1{
+   background-color: aliceblue;
+   border-color:  grey solid;
+   border-radius: 15px;
+   
+
+}
+
+
+.sepbox1{
+   border-radius: 15px;
+   margin: 15px 10px 10px;
+   padding: 10px;
+   width: auto;
+   background-color: aliceblue;
+
+}
+
+#smfc{
+   background-color: #ffa500;
+   border-radius: 15px;
+   margin: 15px 10px 10px;
+   padding: 10px;
+   width: auto;
+
+}
+
+.secret {
+   font-size: 2px;
+}
+
